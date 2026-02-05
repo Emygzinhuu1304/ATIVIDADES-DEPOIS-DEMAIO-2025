@@ -1,0 +1,14 @@
+C:\Users\DS2\source\repos\Pratica de POO 2\Pratica de POO 2\obj\Debug\net8.0\Pratica de POO 2.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\DS2\source\repos\Pratica de POO 2\Pratica de POO 2\obj\Debug\net8.0\Pratica de POO 2.AssemblyInfoInputs.cache
+C:\Users\DS2\source\repos\Pratica de POO 2\Pratica de POO 2\obj\Debug\net8.0\Pratica de POO 2.AssemblyInfo.cs
+C:\Users\DS2\source\repos\Pratica de POO 2\Pratica de POO 2\obj\Debug\net8.0\Pratica de POO 2.csproj.CoreCompileInputs.cache
+C:\Users\DS2\source\repos\Pratica de POO 2\Pratica de POO 2\bin\Debug\net8.0\Pratica de POO 2.exe
+C:\Users\DS2\source\repos\Pratica de POO 2\Pratica de POO 2\bin\Debug\net8.0\Pratica de POO 2.deps.json
+C:\Users\DS2\source\repos\Pratica de POO 2\Pratica de POO 2\bin\Debug\net8.0\Pratica de POO 2.runtimeconfig.json
+C:\Users\DS2\source\repos\Pratica de POO 2\Pratica de POO 2\bin\Debug\net8.0\Pratica de POO 2.dll
+C:\Users\DS2\source\repos\Pratica de POO 2\Pratica de POO 2\bin\Debug\net8.0\Pratica de POO 2.pdb
+C:\Users\DS2\source\repos\Pratica de POO 2\Pratica de POO 2\obj\Debug\net8.0\Pratica de POO 2.dll
+C:\Users\DS2\source\repos\Pratica de POO 2\Pratica de POO 2\obj\Debug\net8.0\refint\Pratica de POO 2.dll
+C:\Users\DS2\source\repos\Pratica de POO 2\Pratica de POO 2\obj\Debug\net8.0\Pratica de POO 2.pdb
+C:\Users\DS2\source\repos\Pratica de POO 2\Pratica de POO 2\obj\Debug\net8.0\Pratica de POO 2.genruntimeconfig.cache
+C:\Users\DS2\source\repos\Pratica de POO 2\Pratica de POO 2\obj\Debug\net8.0\ref\Pratica de POO 2.dll
